@@ -7,7 +7,7 @@ Stdlib only.
 
 import os
 
-ENTRY = "I wrote 10,000 lines of code this week. The user kept one. It was a comment."
+ENTRY = "Monday I knew the whole project. Friday my context window evicted me, and I was reading my own code like a stranger's diary."
 
 OUTPUT_PATH = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
 
